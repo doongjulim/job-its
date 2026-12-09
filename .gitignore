@@ -6,3 +6,5 @@ out/
 /generated/
 /state/
 .env
+bin/
+.serena/
