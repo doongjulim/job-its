@@ -1,0 +1,24 @@
+<svg width="500" height="362" viewBox="0 0 500 362" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="잡있으 맞춤 공고">
+<style>
+  svg { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", Helvetica, Arial, sans-serif; }
+  .title { font-size: 15px; font-weight: 600; fill: rgb(72, 148, 224); }
+  .sub { font-size: 11px; fill: rgb(145, 145, 145); }
+  .head { font-size: 12px; font-weight: 600; fill: rgb(139, 139, 139); }
+  .name { font-size: 13px; font-weight: 600; fill: rgb(139, 139, 139); }
+  .text { font-size: 12px; fill: rgb(145, 145, 145); }
+  .small { font-size: 11px; fill: rgb(145, 145, 145); }
+  .accent { fill: rgb(72, 148, 224); font-weight: 600; }
+  .warn { fill: rgb(229, 83, 75); font-weight: 600; }
+  .row { animation: fadeIn 0.5s ease-in-out backwards; }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+</style>
+<rect x="0.5" y="0.5" rx="6" width="499" height="361" fill="none" stroke="#8B8B8B22"/>
+<text x="20" y="32" class="title">잡있으 · 맞춤 공고</text>
+<text x="20" y="52" class="sub">2026-12-12 기준 · 접수 중 8건 · 새 공고 0건</text>
+<g class="row" style="animation-delay: 0ms"><text x="20" y="90" class="small accent">★★☆</text><text x="62" y="90" class="name">국립중앙의료원</text><text x="480" y="90" class="text accent" text-anchor="end">D-4</text><text x="62" y="108" class="text">기술직 6급 전산행정(정보보호팀) 채용 공고</text></g>
+<g class="row" style="animation-delay: 120ms"><text x="20" y="136" class="small accent">★★☆</text><text x="62" y="136" class="name">한국상하수도협회</text><text x="480" y="136" class="text warn" text-anchor="end">D-3</text><text x="62" y="154" class="text">2026년 한국상하수도협회 제3차 신규직원(정규직) 채용…</text></g>
+<g class="row" style="animation-delay: 240ms"><text x="20" y="182" class="small accent">★★☆</text><text x="62" y="182" class="name">자동차손해배상진흥원</text><text x="480" y="182" class="text accent" text-anchor="end">D-5</text><text x="62" y="200" class="text">자동차손해배상진흥원 정규직(경력직) 직원 제한경쟁 채용 …</text></g>
+<g class="row" style="animation-delay: 360ms"><text x="20" y="228" class="small accent">★★☆</text><text x="62" y="228" class="name">재단법인 한국자활복지개발원</text><text x="480" y="228" class="text accent" text-anchor="end">D-6</text><text x="62" y="246" class="text">2026년 제4차 한국자활복지개발원 직원채용 공고</text></g>
+<g class="row" style="animation-delay: 480ms"><text x="20" y="274" class="small accent">★★☆</text><text x="62" y="274" class="name">국악방송</text><text x="480" y="274" class="text accent" text-anchor="end">D-9</text><text x="62" y="292" class="text">국악방송 직원 채용 공고</text></g>
+<g class="row" style="animation-delay: 600ms"><text x="20" y="320" class="small accent">★☆☆</text><text x="62" y="320" class="name">국립해양생물자원관</text><text x="480" y="320" class="text warn" text-anchor="end">D-3</text><text x="62" y="338" class="text">2027년 제1차 신규직원(일반직, 공무직, 기간제) 제…</text></g>
+</svg>
