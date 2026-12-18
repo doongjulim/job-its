@@ -1,0 +1,24 @@
+<svg width="500" height="362" viewBox="0 0 500 362" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="잡있으 맞춤 공고">
+<style>
+  svg { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", Helvetica, Arial, sans-serif; }
+  .title { font-size: 15px; font-weight: 600; fill: rgb(72, 148, 224); }
+  .sub { font-size: 11px; fill: rgb(145, 145, 145); }
+  .head { font-size: 12px; font-weight: 600; fill: rgb(139, 139, 139); }
+  .name { font-size: 13px; font-weight: 600; fill: rgb(139, 139, 139); }
+  .text { font-size: 12px; fill: rgb(145, 145, 145); }
+  .small { font-size: 11px; fill: rgb(145, 145, 145); }
+  .accent { fill: rgb(72, 148, 224); font-weight: 600; }
+  .warn { fill: rgb(229, 83, 75); font-weight: 600; }
+  .row { animation: fadeIn 0.5s ease-in-out backwards; }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+</style>
+<rect x="0.5" y="0.5" rx="6" width="499" height="361" fill="none" stroke="#8B8B8B22"/>
+<text x="20" y="32" class="title">잡있으 · 맞춤 공고</text>
+<text x="20" y="52" class="sub">2026-12-19 기준 · 접수 중 6건 · 새 공고 0건</text>
+<g class="row" style="animation-delay: 0ms"><text x="20" y="90" class="small accent">★★☆</text><text x="62" y="90" class="name">한국식품안전관리인증원</text><text x="480" y="90" class="text accent" text-anchor="end">D-12</text><text x="62" y="108" class="text">2026년 IT/전산분야 신규직원 채용 공고</text></g>
+<g class="row" style="animation-delay: 120ms"><text x="20" y="136" class="small accent">★★☆</text><text x="62" y="136" class="name">국악방송</text><text x="480" y="136" class="text warn" text-anchor="end">D-2</text><text x="62" y="154" class="text">국악방송 직원 채용 공고</text></g>
+<g class="row" style="animation-delay: 240ms"><text x="20" y="182" class="small accent">★★☆</text><text x="62" y="182" class="name">재단법인 한국장기조직기증원</text><text x="480" y="182" class="text accent" text-anchor="end">D-9</text><text x="62" y="200" class="text">(재)한국장기조직기증원 2026년 제5차 공개채용</text></g>
+<g class="row" style="animation-delay: 360ms"><text x="20" y="228" class="small accent">★★☆</text><text x="62" y="228" class="name">국가생명윤리정책원</text><text x="480" y="228" class="text accent" text-anchor="end">D-12</text><text x="62" y="246" class="text">제2026-5차 직원 채용 공고</text></g>
+<g class="row" style="animation-delay: 480ms"><text x="20" y="274" class="small accent">★☆☆</text><text x="62" y="274" class="name">선박해양플랜트연구소</text><text x="480" y="274" class="text accent" text-anchor="end">D-9</text><text x="62" y="292" class="text">2026년 하반기 정규직(연구직, 기술직, 행정직) 및 …</text></g>
+<g class="row" style="animation-delay: 600ms"><text x="20" y="320" class="small accent">★☆☆</text><text x="62" y="320" class="name">한국수목원정원관리원</text><text x="480" y="320" class="text accent" text-anchor="end">D-9</text><text x="62" y="338" class="text">한국수목원정원관리원 2026년 제4차 신규직원 채용 공고</text></g>
+</svg>
